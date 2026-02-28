@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Селедцов Сергей — Junior Penetration Tester</title>
+  <style>
+    :root {
+      --primary: #0d47a1;
+      --primary-dark: #002171;
+      --accent: #00b8d4;
+      --text: #e0e0e0;
+      --bg: #0a192f;
+      --card: #112240;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 40px;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      color: white;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.4rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .contact {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin: 50px 0;
+    }
+
+    h2 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin-bottom: 20px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 80px;
+      height: 4px;
+      background: var(--primary);
+    }
+
+    .cert {
+      background: linear-gradient(135deg, #1e3a8a, #0d47a1);
+      padding: 30px;
+      border-radius: 16px;
+      margin: 30px 0;
+      box-shadow: 0 10px 30px rgba(0, 71, 161, 0.3);
+      border: 1px solid #1e40af;
+    }
+
+    .cert h3 {
+      color: #a5d8ff;
+      margin-bottom: 16px;
+      font-size: 1.5rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-item {
+      background: var(--card);
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid #1e40af;
+      transition: all 0.25s;
+    }
+
+    .skill-item:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 25px rgba(0,184,212,0.15);
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin: 12px 0;
+      position: relative;
+      padding-left: 28px;
+    }
+
+    ul li::before {
+      content: "→";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .experience-item {
+      margin-bottom: 30px;
+    }
+
+    .experience-item h3 {
+      color: white;
+      margin-bottom: 6px;
+    }
+
+    .period {
+      color: #94a3b8;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 2.6rem; }
+      .container { padding: 30px 15px; }
+      section { margin: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Селедцов Сергей Сергеевич</h1>
+    <div class="subtitle">Junior Penetration Tester</div>
+    
+    <div class="contact">
+      <a href="mailto:your.email@example.com">serhiiseledtsov@gmail.com</a>  
+       •   
+      <a href="tel:+7(9XX)XXX-XX-XX">+370-621-10-885</a>  
+     <!--  •   
+      <a href="https://t.me/yourusername" target="_blank">@yourusername</a> --> 
+       •   
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Ключевой сертификат</h2>
+    <div class="cert">
+      <h3>StandOff 365 × Skillfactory</h3>
+      <p>Успешно завершил практику в рамках программы <strong>Bug Bounty StandOff 365</strong></p>
+      <ul>
+        <li>Практические навыки поиска уязвимостей в реальных проектах</li>
+        <li>Работа с задачами от компаний-партнёров StandOff 365</li>
+        <li>Опыт под руководством опытных менторов-пен тестеров</li>
+        <li>Приобретение навыков bug hunting и отчётности</li>
+      </ul>
+      <p style="margin-top:20px; font-style:italic; color:#a5d8ff;">
+        «Студент приобрёл практические навыки в области поиска уязвимостей, работал с реальными задачами…»
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill-item">Burp Suite / OWASP ZAP</div>
+      <div class="skill-item">Web Application Security</div>
+      <div class="skill-item">OWASP Top 10 (2021)</div>
+      <div class="skill-item">SQL Injection / XSS / CSRF</div>
+      <div class="skill-item">IDOR / Access Control Issues</div>
+      <div class="skill-item">Linux / Bash scripting</div>
+      <div class="skill-item">Nmap / Metasploit (базово)</div>
+      <div class="skill-item">Git / Markdown / отчёты</div>
+      <div class="skill-item">Понимание HTTP/HTTPS, cookies, JWT</div>
+      <div class="skill-item">Bug Bounty методология</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Образование / Курсы</h2>
+    <ul>
+      <li><strong>Skillfactory × StandOff 365</strong> — Практика Bug Bounty / Penetration Testing (сертификат 2025–2026)</li>
+      <li>Курс «Пентест» / «Этичный хакинг» (если есть — укажите название и год)</li>
+      <li>Самостоятельное изучение: PortSwigger Web Security Academy, TryHackMe, Hack The Box (Academy / Starting Point)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Опыт / Проекты</h2>
+    <div class="experience-item">
+      <h3>Практика в Bug Bounty программе StandOff 365</h3>
+      <div class="period">2025 – 2026</div>
+      <ul>
+        <li>Находил и отрабатывал реальные уязвимости в тестовых / партнёрских проектах</li>
+        <li>Писал качественные отчёты с PoC и рекомендациями по исправлению</li>
+        <li>Работал в связке ментор ↔ студент</li>
+      </ul>
+    </div>
+
+    <div class="experience-item">
+      <h3>Личные CTF / лабораторные проекты</h3>
+      <div class="period">2025 – настоящее время</div>
+      <ul>
+        <li>PortSwigger labs — Apprentice / Practitioner уровень</li>
+        <li>TryHackMe — комнаты Web Fundamentals, OWASP Top 10, Burp Suite</li>
+        <li>Собственный write-up на 3–5 уязвимостей </li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Дополнительно</h2>
+    <ul>
+      <li>Готов к релокации / удалённой работе</li>
+      <li>Английский — Intermediate (техническая документация со словарем, bug bounty платформы)</li>
+      <li>Открыт к code review, парному пентесту и менторству</li>
+    </ul>
+  </section>
+
+</div>
+
+</body>
+</html>
